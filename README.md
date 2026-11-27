@@ -4,7 +4,8 @@ To plot the characteristics of UJT (2N2446) and to determine the intrinsic stand
 2. APPARATUS REQUIRED
 S. No.	Components	Specification	Qty.
 1	UJT	2N2446	1
-2	Resistor	1 kΩ	2
+2	Resistor	1 kΩ	
+
 3	Regulated dual power supply	Dual (0–30) V	1
 4	Voltmeter	0–30 V	2
 5	Ammeter	0–30 mA	1
@@ -13,13 +14,20 @@ S. No.	Components	Specification	Qty.
 UJT is the Uni Junction Transistor. It is a three-terminal device. The three terminals are emitter, base 1 and base 2. The equivalent circuit consists of two resistors, one variable resistor and one fixed resistor. The ratio of internal resistance is referred to as intrinsic stand-off ratio (η). It is defined as the ratio of the variable resistance to the total resistance.
 Due to the existing PN junction, there will be a voltage drop. If voltage is applied to the emitter, the device will not turn on until the input voltage is less than the drop across the diode plus the drop at the variable resistance R1.
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
-4. CIRCUIT DIAGRAM
+4. SPICE SIMULATION
+   <img width="1920" height="1080" alt="Screenshot (25)" src="https://github.com/user-attachments/assets/559b86ca-2f33-4dc4-af3c-8d948894e1e5" />
+
  
 Reference circuit diagram reproduced from the supplied record.
 5. UJT EQUIVALENT CIRCUIT
 The UJT equivalent circuit consists of the inter-base resistance RBB divided into two portions, RB1 and RB2, with the emitter PN junction represented by a diode.
 6. UJT CHARACTERISTIC CURVE
 The emitter characteristic is plotted between emitter voltage VE and emitter current IE. The curve contains the cut-off region, peak point, negative resistance region, valley point and saturation region.
+<img width="1920" height="1080" alt="Screenshot (21)" src="https://github.com/user-attachments/assets/04ac00ee-788a-45b7-8620-0571af352bc0" />
+<img width="1920" height="1080" alt="Screenshot (26)" src="https://github.com/user-attachments/assets/29c43093-ac57-4bd6-90eb-b14efdec8aed" />
+
+![Uploading Screenshot (21).png…]()
+
  
 Reference model graph from the supplied record.
 7. PROCEDURE
